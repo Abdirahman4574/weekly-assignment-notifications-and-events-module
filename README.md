@@ -1,0 +1,1 @@
+# weekly-assignment-notifications-and-events-module
